@@ -1,0 +1,15 @@
+/* Фон сторінки */
+body {
+  background-color: #FCEFD9; 
+  margin: 0;
+}
+
+.container-fluid{
+      background-color: #F4A261; 
+  margin: 0;
+
+}
+.logo{
+    height: 50px;;
+    width: 50px;;
+}
